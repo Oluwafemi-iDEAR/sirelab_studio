@@ -1,0 +1,5 @@
+{
+  "path": "../sirelab/src/**/*.{ts,tsx}",
+  "schema": "schema.json",
+  "generates": "../sirelab/src/sanity.types.ts"
+}
