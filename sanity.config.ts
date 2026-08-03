@@ -4,6 +4,7 @@ import { visionTool } from "@sanity/vision";
 
 import { schemaTypes } from "./schemaTypes";
 import { deskStructure } from "./structure";
+import { sireTheme } from "./theme";
 
 const projectId = process.env.SANITY_STUDIO_PROJECT_ID ?? "your-project-id";
 const dataset = process.env.SANITY_STUDIO_DATASET ?? "production";
@@ -15,6 +16,7 @@ export default defineConfig({
   title: "SIRE Lab",
   projectId,
   dataset,
+  theme: sireTheme,
   plugins: [
     structureTool({ structure: deskStructure }),
     visionTool({ defaultApiVersion: apiVersion }),

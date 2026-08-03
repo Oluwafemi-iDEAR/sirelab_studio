@@ -18,6 +18,7 @@ const HIDDEN_TYPES = [
   "publication",
   "event",
   "programContact",
+  "outstandingStudent",
 ];
 
 export const deskStructure: StructureResolver = (S, context) =>
@@ -80,6 +81,12 @@ export const deskStructure: StructureResolver = (S, context) =>
       orderableDocumentListDeskItem({
         type: "teamMember",
         title: "Team Members",
+        S,
+        context,
+      }),
+      orderableDocumentListDeskItem({
+        type: "outstandingStudent",
+        title: "Hall of Fame",
         S,
         context,
       }),

@@ -15,6 +15,7 @@ import { publication } from "./documents/publication";
 import { event } from "./documents/event";
 import { faq, milestone, teamMember } from "./documents/people";
 import { course, discipline, programContact } from "./documents/contact";
+import { outstandingStudent } from "./documents/hallOfFame";
 
 const objects = [
   blockContent,
@@ -40,6 +41,7 @@ const documents = [
   faq,
   programContact,
   course,
+  outstandingStudent,
 ];
 
 export const schemaTypes = [...documents, ...objects];
