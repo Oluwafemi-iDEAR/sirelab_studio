@@ -19,6 +19,8 @@ const HIDDEN_TYPES = [
   "event",
   "programContact",
   "outstandingStudent",
+  "contactMessage",
+  "subscriber",
 ];
 
 export const deskStructure: StructureResolver = (S, context) =>
@@ -109,6 +111,12 @@ export const deskStructure: StructureResolver = (S, context) =>
       // --- Contact ---
       S.documentTypeListItem("programContact").title("Program Contacts"),
       S.documentTypeListItem("discipline").title("Disciplines"),
+
+      S.divider(),
+
+      // --- Inbox (website form submissions) ---
+      S.documentTypeListItem("contactMessage").title("Contact Messages"),
+      S.documentTypeListItem("subscriber").title("Subscribers"),
 
       S.divider(),
 
