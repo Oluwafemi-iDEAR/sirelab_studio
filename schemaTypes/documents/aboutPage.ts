@@ -98,6 +98,30 @@ export const aboutPage = defineType({
         }),
       ],
     }),
+    defineField({
+      name: "showcase",
+      title: "Slide Deck Showcase",
+      description:
+        "An embedded PDF deck shown on the About page between 'What We Do' and 'People'.",
+      type: "object",
+      fields: [
+        defineField({ name: "heading", type: "string" }),
+        defineField({ name: "intro", type: "text", rows: 3 }),
+        defineField({
+          name: "pdf",
+          title: "Deck (PDF)",
+          description: "Upload the presentation as a PDF (export PPTX → PDF).",
+          type: "file",
+          options: { accept: ".pdf" },
+        }),
+        defineField({
+          name: "downloadLabel",
+          title: "Download button label",
+          type: "string",
+          initialValue: "Download full deck (PDF)",
+        }),
+      ],
+    }),
   ],
   preview: {
     prepare: () => ({ title: "About Page" }),
